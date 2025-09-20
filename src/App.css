@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito", sans-serif;
+}
+
+nav {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* ✅ Box shadow */
+}
+
+.hero {
+  background: linear-gradient(180deg, #47fdae, #75857a22 60%);
+  background-color: black;
+  display: flex;
+  justify-content: space-evenly;
+}
+.heading {
+  font-size: 50px;
+}
+.clr{
+  background: linear-gradient(180deg, #47fdae, #75857a22 60%);
+
+}
+
+.hero-latest-btn {
+  background-color: #ff4141;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+.offer {
+  background: linear-gradient(180deg, #47fdae, #75857a22 60%);
+  display: flex;
+  justify-content: space-evenly;
+}
+.csd {
+  transition: 0.5s;
+  margin-inline: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.csd:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.icon_logo a {
+  margin-inline: 10px;
+}
+
+.nav-link.active {
+  /* margin-top: 20px; */
+  text-decoration: 3px solid #47fdae underline;
+}
+hr{
+  background-color: #47fdae;
+}
