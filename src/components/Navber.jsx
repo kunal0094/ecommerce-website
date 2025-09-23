@@ -15,7 +15,7 @@ const Navber = () => {
 
             <img src={logo} alt="logo" height={"50px"} />
             <br />
-            <p className="fs-3 fw-bold m-0 p-0 mx-1">Shopifyss</p>
+            <p className="fs-3 fw-bold m-0 p-0 mx-1">Shopify</p>
           </NavLink>
 
           <button
